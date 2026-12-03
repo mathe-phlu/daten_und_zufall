@@ -26,39 +26,40 @@
 
 <ol class="klammer-a"><li>Berechnen Sie – getrennt nach Rechts- und Linkshändern – je ein $95\%$-Konfidenzintervall für den Anteil der Personen, die in den letzten zwei Jahren Verletzungen
 beim Auto oder Moped fahren erlitten.</li><li>Interpretieren Sie Ihr Ergebnis im Hinblick auf die These des Psychologie-
-Professors.</li></ol><div class="stufen"><div class="reiter"><button type="button" data-stufe="starthilfe" aria-expanded="false">Starthilfe</button><button type="button" data-stufe="loesung" aria-expanded="false">Lösung</button></div><div class="faltung" data-stufe="starthilfe" hidden><ul><li>Berechnen Sie separate 95%-Konfidenzintervalle für beide Gruppen</li><li>Verwenden Sie die Formel $\hat{p} \pm 1.96 \cdot \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}$</li><li>Prüfen Sie, ob sich die Intervalle überschneiden</li><li>Interpretieren Sie die praktische Bedeutung der Unterschiede</li></ul></div><div class="faltung" data-stufe="loesung" hidden><div class="tabelle"><table><tr><td class="c sr"></td><td class="l sl so" style="background:#f2f2f2"><strong>Daten</strong></td><td class="l sl sr so" style="background:#f2f2f2"><strong>Gesucht</strong></td></tr><tr><td class="c sr"></td><td class="l sl so">Gesamtstichprobe: 2000 Studenten</td><td class="l sl sr so">95%-Konfidenzintervalle</td></tr><tr><td class="c sr"></td><td class="l sl">Rechtshänder: 90.5% = 1810 Personen</td><td class="l sl sr">für Unfallraten</td></tr><tr><td class="c sr"></td><td class="l sl">Linkshänder: 9.5% = 190 Personen</td><td class="l sl sr">beider Gruppen</td></tr><tr><td class="l sr"><strong>Unfallraten:</strong></td><td class="l sl so">Rechtshänder: 7.8%</td><td class="l sl sr so">Interpretation der</td></tr><tr><td class="c sr"></td><td class="l sl">Linkshänder: 16.8%</td><td class="l sl sr">Unterschiede</td></tr></table></div>
+Professors.</li></ol><div class="stufen"><div class="reiter"><button type="button" data-stufe="starthilfe" aria-expanded="false">Starthilfe</button><button type="button" data-stufe="loesung" aria-expanded="false">Lösung</button></div><div class="faltung" data-stufe="starthilfe" hidden><ul><li>Berechnen Sie separate 95%-Konfidenzintervalle für beide Gruppen</li><li>Setzen Sie wie bei der Partei A (Abschnitt 8.2.3) an: $|X - np| \leq 1.96 \cdot \sqrt{np(1-p)}$, und lösen Sie nach $p$ auf</li><li>Prüfen Sie, ob sich die Intervalle überschneiden</li><li>Interpretieren Sie die praktische Bedeutung der Unterschiede</li></ul></div><div class="faltung" data-stufe="loesung" hidden><div class="tabelle"><table><tr><td class="c sr"></td><td class="l sl so" style="background:#f2f2f2"><strong>Daten</strong></td><td class="l sl sr so" style="background:#f2f2f2"><strong>Gesucht</strong></td></tr><tr><td class="c sr"></td><td class="l sl so">Gesamtstichprobe: 2000 Studenten</td><td class="l sl sr so">95%-Konfidenzintervalle</td></tr><tr><td class="c sr"></td><td class="l sl">Rechtshänder: 90.5% = 1810 Personen</td><td class="l sl sr">für Unfallraten</td></tr><tr><td class="c sr"></td><td class="l sl">Linkshänder: 9.5% = 190 Personen</td><td class="l sl sr">beider Gruppen</td></tr><tr><td class="l sr"><strong>Unfallraten:</strong></td><td class="l sl so">Rechtshänder: 7.8%</td><td class="l sl sr so">Interpretation der</td></tr><tr><td class="c sr"></td><td class="l sl">Linkshänder: 16.8%</td><td class="l sl sr">Unterschiede</td></tr></table></div>
 <h4>(a) Konfidenzintervalle berechnen:</h4>
-<aside class="merksatz"><strong>Konfidenzintervall:</strong> Ein 95%-Konfidenzintervall gibt den Bereich an, in dem der wahre Anteil mit 95% Wahrscheinlichkeit liegt.</aside>
+<aside class="merksatz"><strong>Konfidenzintervall:</strong> Gesucht sind alle $p$, mit denen das Stichprobenergebnis verträglich ist, wenn wir $95\%$ Sicherheit zugrunde legen – also alle $p$, für die $X$ im $95\%$-Intervall um $\mu = np$ liegt.</aside>
+<p>Wie bei der Partei A modellieren wir mit $B(n; p)$, approximieren mit $N(\mu; \sigma)$ und lösen
+\[|X - np| \leq 1.96 \cdot \sqrt{n\,p\,(1-p)}\]
+nach $p$ auf: quadrieren, ausmultiplizieren, ordnen, Mitternachtsformel.</p>
 <h4>Rechtshänder (n = 1810):</h4>
-<p><strong>Schätzung des Anteils:</strong> $\hat{p} = 0.078$</p>
-<p><strong>Standardfehler:</strong> Der Standardfehler misst die Unsicherheit unserer Schätzung:
-$$SE = \sqrt{\frac{\hat{p}(1-\hat{p})}{n}} = \sqrt{\frac{0.078 \cdot 0.922}{1810}} = \sqrt{\frac{0.0719}{1810}} = 0.0063$$</p>
-<p><strong>95%-Konfidenzintervall:</strong>
+<p>$X = 0.078 \cdot 1810 \approx 141$ Verletzte.
 \begin{align*}
-\hat{p} \pm 1.96 \cdot SE &amp;= 0.078 \pm 1.96 \cdot 0.0063\\
-&amp;= 0.078 \pm 0.0124\\
-&amp;= [0.0656; 0.0904]
-\end{align*}</p>
-<aside class="merksatz"><strong>Rechtshänder:</strong> Die wahre Unfallrate liegt mit 95% Sicherheit zwischen 6.7% und 9.1%.</aside>
+|141 - 1810p| &amp;\leq 1.96 \cdot \sqrt{1810\, p\,(1-p)} &amp;|(\;)^2
+\end{align*}
+Ausmultiplizieren und Umordnen ergibt (Koeffizienten gerundet):
+\[1.0021p^2 - 0.15792p + 0.006068 \leq 0\]
+Mit der Mitternachtsformel: Nullstellen $0.06643$ und $0.09116$, nach aussen gerundet
+\[6.6\% \leq p \leq 9.2\%\]</p>
+<aside class="merksatz"><strong>Rechtshänder:</strong> Mit jedem $p$ zwischen $6.6\%$ und $9.2\%$ ist das Ergebnis $7.8\%$ verträglich, wenn wir $95\%$ Sicherheit zugrunde legen.</aside>
 <h4>Linkshänder (n = 190):</h4>
-<p><strong>Schätzung des Anteils:</strong> $\hat{p} = 0.168$</p>
-<p><strong>Standardfehler:</strong> Bei kleinerer Stichprobe ist der Standardfehler grösser:
-$$SE = \sqrt{\frac{0.168 \cdot 0.832}{190}} = \sqrt{\frac{0.1398}{190}} = 0.0271$$</p>
-<p><strong>95%-Konfidenzintervall:</strong>
+<p>$X = 0.168 \cdot 190 \approx 32$ Verletzte.
 \begin{align*}
-0.168 \pm 1.96 \cdot 0.0271 &amp;= 0.168 \pm 0.0531\\
-&amp;= [0.1149; 0.2211]
-\end{align*}</p>
-<p>Nach Rundung: $[0.114; 0.222]$</p>
-<aside class="merksatz"><strong>Linkshänder:</strong> Die wahre Unfallrate liegt mit 95% Sicherheit zwischen 11.4% und 22.2%.</aside>
+|32 - 190p| &amp;\leq 1.96 \cdot \sqrt{190\, p\,(1-p)} &amp;|(\;)^2
+\end{align*}
+Ausmultiplizieren und Umordnen ergibt (Koeffizienten gerundet):
+\[1.0202p^2 - 0.35706p + 0.028366 \leq 0\]
+Mit der Mitternachtsformel: Nullstellen $0.12190$ und $0.22809$, nach aussen gerundet
+\[12.1\% \leq p \leq 22.9\%\]</p>
+<aside class="merksatz"><strong>Linkshänder:</strong> Mit jedem $p$ zwischen $12.1\%$ und $22.9\%$ ist das Ergebnis $16.8\%$ verträglich, wenn wir $95\%$ Sicherheit zugrunde legen.</aside>
 <h4>(b) Interpretation der Ergebnisse:</h4>
 <h4>Überschneidung der Konfidenzintervalle:</h4>
-<div class="tabelle"><table><tr style="background:#f2f2f2"><td class="l sl so"><strong>Gruppe</strong></td><td class="c sl so"><strong>Konfidenzintervall</strong></td><td class="c sl sr so"><strong>Breite des Intervalls</strong></td></tr><tr><td class="l sl so">Rechtshänder</td><td class="c sl so">[6.5%; 9.1%]</td><td class="c sl sr so">2.6 Prozentpunkte</td></tr><tr><td class="su l sl">Linkshänder</td><td class="su c sl">[11.4%; 22.2%]</td><td class="su c sl sr">10.8 Prozentpunkte</td></tr></table></div>
+<div class="tabelle"><table><tr style="background:#f2f2f2"><td class="l sl so"><strong>Gruppe</strong></td><td class="c sl so"><strong>Konfidenzintervall</strong></td><td class="c sl sr so"><strong>Breite des Intervalls</strong></td></tr><tr><td class="l sl so">Rechtshänder</td><td class="c sl so">[6.6%; 9.2%]</td><td class="c sl sr so">2.6 Prozentpunkte</td></tr><tr><td class="su l sl">Linkshänder</td><td class="su c sl">[12.1%; 22.9%]</td><td class="su c sl sr">10.8 Prozentpunkte</td></tr></table></div>
 <p><strong>Wichtige Beobachtung:</strong> Die Konfidenzintervalle sind disjunkt - sie überschneiden sich nicht!</p>
 <h4>Statistische Bewertung:</h4>
-<ul><li>Die Nicht-Überschneidung bedeutet einen statistisch signifikanten Unterschied</li><li>Es gibt kein gemeinsames $p$, das beide Stichprobenergebnisse erklären könnte</li><li>Das relative Risiko beträgt: $\frac{16.8}{7.8} = 2.15$ (mehr als doppelt so hoch)</li></ul>
+<ul><li>Es gibt kein gemeinsames $p$, mit dem beide Stichprobenergebnisse verträglich wären</li><li>Das relative Risiko beträgt: $\frac{16.8}{7.8} = 2.15$ (mehr als doppelt so hoch)</li></ul>
 <h4>Praktische Bedeutung:</h4>
-<ul><li>Selbst im günstigsten Fall (untere Grenze Links vs. obere Grenze Rechts): $\frac{11.4}{9.1} = 1.25$-faches Risiko</li><li>Im ungünstigsten Fall: $\frac{22.2}{6.5} = 3.42$-faches Risiko</li><li>Die kleine Stichprobe bei Linkshändern (n = 190) führt zu grösserer Unsicherheit</li></ul>
+<ul><li>Selbst im günstigsten Fall (untere Grenze Links vs. obere Grenze Rechts): $\frac{12.1}{9.2} \approx 1.32$-faches Risiko</li><li>Im ungünstigsten Fall: $\frac{22.9}{6.6} \approx 3.47$-faches Risiko</li><li>Die kleine Stichprobe bei Linkshändern (n = 190) führt zu grösserer Unsicherheit</li></ul>
 <aside class="merksatz"><strong>Schlussfolgerung:</strong> Die Daten stützen Professor Corens These eindeutig. Linkshänder haben ein signifikant höheres Unfallrisiko im Strassenverkehr. Mögliche Erklärungen: Fahrzeuge und Verkehrsführung sind für Rechtshänder optimiert.</aside></div></div></div><p class="fundort">Im Video: <a href="../../lernweg-8/welche-p-passen-das-konfidenzintervall/index.html">Etappe 6 · Welche p passen? Das Konfidenzintervall</a> <span class="zeit">bei 5:49</span></p><p class="heimknopf"><a href="../../index.html"><span class="haus" aria-hidden="true">⌂</span>Material</a></p>
 </main>
 <footer><div class="seitenfuss"><span class="wo"><b>MA01.07 · MA01.08</b> Daten und Zufall</span><span class="wer">Henrike Allmendinger · Herbstsemester 2026<a class="pinnwand" href="https://www.taskcards.de/#/board/c1b7fe7b-28eb-41b2-bf38-60c4264a9f8c?token=f0e203a1-210e-433c-b544-aa6498378d53" target="_blank" rel="noopener">Feedback</a></span></div></footer>
